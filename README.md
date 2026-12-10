@@ -1,0 +1,2 @@
+# test
+Repository pertama untuk belajar Git dan GitHub.
